@@ -1,6 +1,6 @@
 {
   "name": "maven-api-client",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "TypeScript client for the Maven Central REST API",
   "homepage": "https://github.com/ElJijuna/maven-api-client#readme",
   "bugs": {
