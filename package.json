@@ -46,6 +46,7 @@
     "lint:fix": "eslint . --fix",
     "test": "jest",
     "test:coverage": "jest --coverage",
+    "test:client": "npm run build && node test-client/test.js",
     "docs": "typedoc"
   },
   "devDependencies": {

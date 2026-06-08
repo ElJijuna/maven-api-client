@@ -17,7 +17,7 @@ export class ArtifactResource {
     const data = await this.request<MavenVersionsResult>(
       '/solrsearch/select',
       {
-        q: `g:${this.groupId}+AND+a:${this.artifactId}`,
+        q: `g:${this.groupId} AND a:${this.artifactId}`,
         core: 'gav',
         rows: 200,
         wt: 'json',
@@ -32,7 +32,7 @@ export class ArtifactResource {
     const data = await this.request<MavenVersionsResult>(
       '/solrsearch/select',
       {
-        q: `g:${this.groupId}+AND+a:${this.artifactId}`,
+        q: `g:${this.groupId} AND a:${this.artifactId}`,
         core: 'gav',
         rows: 200,
         wt: 'json',
@@ -51,7 +51,7 @@ export class ArtifactResource {
     const data = await this.request<MavenVersionsResult>(
       '/solrsearch/select',
       {
-        q: `g:${this.groupId}+AND+a:${this.artifactId}`,
+        q: `g:${this.groupId} AND a:${this.artifactId}`,
         core: 'gav',
         rows: 200,
         wt: 'json',

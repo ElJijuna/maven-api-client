@@ -63,6 +63,7 @@ describe('ArtifactResource', () => {
       expect(url).toContain('core=gav');
       expect(url).toContain('com.example');
       expect(url).toContain('my-artifact');
+      expect(url).toContain('AND');
     });
 
     it('returns array of version strings', async () => {
